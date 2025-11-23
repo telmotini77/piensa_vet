@@ -1,0 +1,16 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  background: #ffffff;
+  border-bottom: 1px solid #eee;
+}
+
+.navbar .brand { font-weight: 700; color: #333; text-decoration: none; }
+
+.navbar .links a { margin-right: 1rem; text-decoration: none; color: #555 }
+
+.auth { display:flex; gap:0.5rem; align-items:center }
+
+button { padding: 0.35rem 0.6rem }

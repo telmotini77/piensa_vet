@@ -1,0 +1,4 @@
+.hero { display:flex; gap:2rem; align-items:center; padding:2rem }
+.hero-content { max-width:640px }
+.hero-image img { width:360px; border-radius:10px }
+.btn { display:inline-block; padding:0.6rem 1rem; background:#1976d2; color:#fff; border-radius:6px; text-decoration:none }

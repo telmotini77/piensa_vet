@@ -1,0 +1,19 @@
+<nav class="navbar">
+  <a routerLink="/" class="brand">Piensa Veterinaria</a>
+
+  <div class="links">
+    <a routerLink="/">Inicio</a>
+    <a routerLink="/mascotas">Mascotas</a>
+    <a routerLink="/contactos">Contactos</a>
+  </div>
+
+  <div class="auth">
+    <ng-container *ngIf="auth.isAuthenticated(); else guest">
+      <span class="user">{{ auth.getUser()?.email }}</span>
+      <button (click)="logout()">Cerrar sesión</button>
+    </ng-container>
+    <ng-template #guest>
+      <a routerLink="/login">Login</a>
+    </ng-template>
+  </div>
+</nav>
